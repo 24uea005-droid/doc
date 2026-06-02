@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ayshu's CI/CD Project</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background:linear-gradient(135deg,#667eea,#764ba2);
+            color:white;
+            text-align:center;
+        }
+
+        .container{
+            margin-top:100px;
+        }
+
+        .card{
+            background:rgba(255,255,255,0.15);
+            width:500px;
+            margin:auto;
+            padding:30px;
+            border-radius:20px;
+            backdrop-filter:blur(10px);
+        }
+
+        button{
+            background:white;
+            color:#764ba2;
+            border:none;
+            padding:12px 20px;
+            border-radius:10px;
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+        button:hover{
+            transform:scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h1>🚀 CI/CD Deployment Dashboard</h1>
+
+        <h2>Welcome Ayshu 👋</h2>
+
+        <p>
+            This application was automatically deployed using
+            GitHub Pages and GitHub Actions.
+        </p>
+
+        <h3 id="status">Status: Ready ✅</h3>
+
+        <button onclick="deploy()">
+            Simulate Deployment
+        </button>
+
+    </div>
+</div>
+
+<script>
+function deploy(){
+    document.getElementById("status").innerHTML =
+    "Status: Deployment Successful 🎉";
+}
+</script>
+
+</body>
+</html>
